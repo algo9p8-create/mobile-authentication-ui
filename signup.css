@@ -6,7 +6,7 @@ body {
     background-color: #58595B;
 }
 .wrapper {
-    height: 100vh;
+    height: 100dvh;
     display: flex;
     flex-direction: column;
 }
@@ -71,6 +71,8 @@ body {
     height: 61px;
     width: 305px;
     border-radius: 23px;
+    padding-left: 20px;
+    font-size: 0.8rem;
 }
 .container-2 .div-input img {
     position: absolute;
